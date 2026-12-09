@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: <a href='#'>Affiliations</a>. Address. Contacts. Motto. Etc.
+subtitle: ""
 
 profile:
   align: right
@@ -24,9 +24,11 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-Hi, I'm Xiaoyan!
+Hi, I'm Xiaoyan Lei!
 
-I am currently pursuing my studies and research at Central South University under the supervision of Prof. Biao Luo and Prof. Tingwen Huang. My research focuses on multi-agent multimodal collaborative perception, with particular interests in collaborative perception, 3D object detection, point cloud super-resolution, and motion prediction.
+I am currently a Ph.D. student at Central South University, under the supervision of [Prof. Biao Luo](https://faculty.csu.edu.cn/luobiao/en/more/83633/tdgd/index.htm) and [Prof. Tingwen Huang](https://www.twas.org/directory/huang-tingwen).
+
+My research focuses on multi-agent multimodal collaborative perception, with particular interests in collaborative perception, 3D object detection, point cloud super-resolution, and motion prediction.
 
 Here, I will share my research progress, projects, and academic insights. I welcome opportunities to connect with others who share similar research interests, exchange ideas, and explore new possibilities together.
 
